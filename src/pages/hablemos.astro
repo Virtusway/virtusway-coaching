@@ -2,7 +2,7 @@
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import Layout from "../layouts/Layout.astro";
-import { BOOKINGS_URLS, CONTACT_EMAIL } from "../lib/constants";
+import { CALENDLY_URLS, CONTACT_EMAIL } from "../lib/constants";
 
 const pasos = [
   {
@@ -66,7 +66,7 @@ const pasos = [
 
         <div class="mt-10 flex flex-wrap items-center gap-4">
           <a
-            href={BOOKINGS_URLS.hablar}
+            href={CALENDLY_URLS.hablar}
             class="btn btn-primary"
             target="_blank"
             rel="noopener noreferrer"
@@ -82,6 +82,11 @@ const pasos = [
           <span class="tick">Sin coste</span>
           <span class="tick">Sin compromiso</span>
         </div>
+
+        <p class="mt-4 text-[0.85rem] leading-relaxed text-ink-soft">
+          Al pulsar «Reservar los 20 minutos» se abre Calendly, en una pestaña nueva: eliges allí el
+          día y la hora.
+        </p>
       </div>
     </section>
 
